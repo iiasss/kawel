@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Psych Pinning 💚</title>
+
+  <style>
+    body {
+      background-color: #b8e6b8;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow: hidden;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      color: #2f5e2f;
+      margin-top: 40px;
+    }
+
+    #message {
+      display: none;
+      margin-top: 20px;
+      font-size: 28px;
+      color: #1f3d1f;
+      animation: pop 0.5s ease;
+      padding: 20px;
+    }
+
+    @keyframes pop {
+      from {
+        transform: scale(0.5);
+        opacity: 0;
+      }
+
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .meowth-btn {
+      width: 200px;
+      cursor: pointer;
+      transition: transform 0.2s;
+      margin-top: 50px;
+    }
+
+    .meowth-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .click-text {
+      font-size: 22px;
+      color: #2f5e2f;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .sticker {
+      position: absolute;
+      width: 110px;
+    }
+
+    .left {
+      left: 20px;
+      bottom: 20px;
+    }
+
+    .right {
+      right: 20px;
+      bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>For You 💚</h1>
+
+  <img
+    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png"
+    class="meowth-btn"
+    onclick="showMessage()"
+  >
+
+  <div class="click-text">
+    click me!
+  </div>
+
+  <div id="message">
+    congrats, meowth! halfway through, woohoo! 💚
+  </div>
+
+  <!-- stickers -->
+  <img
+    src="https://media.tenor.com/qO7vU9h1x0UAAAAi/sparkles.gif"
+    class="sticker left"
+  >
+
+  <img
+    src="https://media.tenor.com/qO7vU9h1x0UAAAAi/sparkles.gif"
+    class="sticker right"
+  >
+
+  <script>
+    function showMessage() {
+      console.log("Meowth button clicked");
+      
+      const message = document.getElementById("message");
+      message.style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
